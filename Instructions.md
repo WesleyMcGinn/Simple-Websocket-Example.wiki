@@ -1,5 +1,3 @@
-# Instructions
-
 ## You will need:
  - A computer (Preferably on windows software),
  - Access to the localhost document repository (the one you are in now),
