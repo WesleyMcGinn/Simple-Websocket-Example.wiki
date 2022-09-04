@@ -4,7 +4,7 @@
  - The ability to download an app.
 
 ## Installing node.js and Websocket
-Node.js is a software that will allow you to easily host websites of all kinds using your computer as the server.  It is one of the best server softwares to use because it can handle multiple requests simultaneously.
+Node.js is a software that will allow you to easily host websites of all kinds using your computer as the server.  It is one of the best server software to use because it can handle multiple requests simultaneously.
 
 To install node.js, click either button on [this page](https://nodejs.org/).
 
